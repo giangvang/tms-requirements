@@ -27,3 +27,4 @@
 ## Traceability
 - Mỗi UC issue liên kết với FEAT và NEED tương ứng.
 - Mỗi Pull Request phải mention ít nhất một issue.
+- Hoàn thiện tài liệu quản lý yêu cầu TMS.
